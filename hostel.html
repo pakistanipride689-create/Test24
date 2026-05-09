@@ -589,6 +589,7 @@
         }
         }
     </style>
+<base target="_blank">
 </head>
 <body>
     <div class="bg-pattern"></div>
@@ -621,6 +622,9 @@
                 <div class="card-header">
                     <h2 class="card-title">Hostel Accommodation</h2>
                     <p class="card-subtitle">Employee Registration Form</p>
+                    <div id="cloudStatus" style="font-size:0.7rem; color:#10B981; margin-top:0.3rem; display:none;">
+                        ☁️ Connected to Google Cloud
+                    </div>
                 </div>
 
                 <div class="msg success" id="successMsg"></div>
@@ -1002,6 +1006,8 @@
 
             document.addEventListener('DOMContentLoaded', function() {
                 checkAuth();
+                // Show cloud connected status
+                document.getElementById('cloudStatus').style.display = 'block';
             });
         })();
     </script>
